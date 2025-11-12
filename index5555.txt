@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title> Color Theme Example </title>
+  <style>
+    body {
+      background:#1ABAA0ED;
+    }
+    h1{
+      color:#AA1818ED;
+    }
+    p { color:#163F9AED;
+      
+    }
+  </style>
+</head>
+
+<body>
+ <h1> "IMPORTANCE OF CSS"</h1>
+ <p>
+CSS is the backbone of web design. It separates styling from HTML, keeping code clean and maintainable. It ensures consistent look and feel across all pages, supports responsive layouts for every device, and speeds up page loading with efficient code. Developers can update designs instantly—change colors, fonts, or layouts without touching content. CSS powers smooth animations, transitions, and interactive effects that enhance user experience. It also enables accessibility features like scalable text and high-contrast modes. In short, CSS makes websites fast, flexible, beautiful, and inclusive.
+   
+ </p>
+ 
+</body>
+
+</html>
